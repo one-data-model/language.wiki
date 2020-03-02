@@ -1,0 +1,1 @@
+Scratchpad for ideas before going to the spec
