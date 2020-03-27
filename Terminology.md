@@ -1,12 +1,12 @@
 # Terminology 
 
-| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |
-| -------------  | ------------------- |
-| odmThing       | LwM2M device        |
-| odmObject      | Object              |
-| odmAction      | Resource            |
-| odmEvent       | (SEND interface?)   |
-| odmProperty    | Resource            |
+| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |  OCF |
+| -------------  | ------------------- |------------------- |
+| odmThing       | LwM2M device        |    OCF Device  |
+| odmObject      | Object              |    OCF Resource    |
+| odmAction      | Resource            |    OCF Resource |
+| odmEvent       | (SEND interface?)   |    response of Observe   |
+| odmProperty    | Resource            |    JSON property   |
 
 
 
