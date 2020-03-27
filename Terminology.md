@@ -1,6 +1,6 @@
 # Terminology 
 
-| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |  OCF |
+| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |  [OCF][ocf-spec]|
 | -------------  | ------------------- |------------------- |
 | odmThing       | LwM2M device        |    OCF Device  |
 | odmObject      | Object              |    OCF Resource    |
@@ -46,3 +46,4 @@
 
 
 [lwm2m-spec]: http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html
+[ocf-spec]: https://openconnectivity.org/developer/specifications/
