@@ -19,11 +19,11 @@
 | description   | human readable description                                              | Description         | description          |
 | title         | human readable title to display                                         | Name                | title                |
 | $comment      | explanatory comments                                                    | XML comments        | N/A                  |
-| odmRequired   | Array of JSON Pointers to mandatory items in a valid definition         | Optional            | JSON required        |
-| odmComponent  | Array of JSON Pointers to definitions to be included                    | N/A                 | N/A                  |
+| odmRequired   | Array of JSON Pointers to mandatory items in a valid definition         | Optional            | required             |
+| odmComponent  | Array of JSON Pointers to definitions to be included                    | N/A                 | $ref                 |
 | odmRef        | reference to a definition to be used as a template for a new definition | Re-usable resources | $ref                 |
-| readable      | Reads are allowed                                                       | Operations: R       | readOnly             |
-| writeable     | Writes are allowed                                                      | Operations: W       | N/A                  |
+| readable      | Reads are allowed                                                       | Operations: R       | readOnly, Note 1     |
+| writable      | Writes are allowed                                                      | Operations: W       | readOnly, Note 1     |
 | observable    | flag to indicate asynchronous notification is available                 | (always)            | (always)             |
 | contentFormat | IANA media type string                                                  | text/raw/SenML      | N/A                  |
 | subtype       | subtype enumeration                                                     | (Part of) Type      | N/A                  |
@@ -33,19 +33,25 @@
 | scaleMinimum  | lower limit of value in units                                           | N/A                 | N/A                  |
 | scaleMaximum  | upper limit of value in units                                           | N/A                 | N/A                  |
 | type          | JSON data type                                                          | Type                | identical            |
-| minimum       | lower limit of value in the representation format                       | RangeEnumeration    | identical            |
-| maximum       | upper limit of value in the representation format                       | RangeEnumeration    | identical            |
-| multipleOf    | indicates the resolution of the number in representation format         | N/A                 |  N/A                 |
+| minimum       | lower limit of value in the representation format                       | RangeEnumeration    | identical, Note 2    |
+| maximum       | upper limit of value in the representation format                       | RangeEnumeration    | identical, Note 2    |
+| multipleOf    | indicates the resolution of the number in representation format         | N/A                 |  step, Note 2        |
 | enum          | enumeration constraint                                                  | TBD: Enumeration    | identical            |
 | pattern       | regular expression to constrain a string pattern                        | N/A                 | identical            |
 | format        | JSON Schema formats                                                     | N/A                 | identical            |
 | minLength     | shortest length string in octets                                        | RangeEnumeration    | identical            |
 | maxLength     | longest length string in octets                                         | RangeEnumeration    | identical            |
 | default       | specifies the default value for initialization                          | N/A                 | identical            |
-| const         | specifies a constant value for a data item or property                  | N/A                 | N/A                  |
+| const         | specifies a constant value for a data item or property                  | N/A                 | enum with single value |
 
 
-Note: OCF is using [Open API Specification 2.0][oas] as data model mechanism.
+OCF is using [Open API Specification 2.0][oas] as data model mechanism.
+
+Note 1: OpenAPI specification has different sections in the modeling lanuage which can be used to make readable and writable explicit.
+When a resource can be updated and is using a single schema for the payloads then the readOnly means that that property should not occur in the update payload.
+
+Note 2: For data definitions the JSON schema constructs are used. 
+However each implementation can be further restricted by using range and step properties.
 
 
 [lwm2m-spec]: http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html
