@@ -1,6 +1,6 @@
 # Terminology
 
-| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |  [OCF][ocf-spec]|
+| ODM Definition | [OMA IPSO/LwM2M][lwm2m-spec]      |  [Open Connectivity Foundation (OCF)][ocf-spec]|
 | -------------  | ------------------- |------------------- |
 | odmThing       | LwM2M device        |    OCF Device  |
 | odmObject      | Object              |    OCF Resource    |
