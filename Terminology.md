@@ -45,7 +45,7 @@
 | const         | specifies a constant value for a data item or property                  | N/A                 | N/A                  |
 
 
-Note, OCF is using [Open API Specification 2.0][oas] as data model mechanism.
+Note: OCF is using [Open API Specification 2.0][oas] as data model mechanism.
 
 
 [lwm2m-spec]: http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/HTML-Version/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.html
